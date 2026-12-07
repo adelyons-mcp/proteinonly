@@ -1,0 +1,13 @@
+{
+  "name": "proteinonly",
+  "version": "1.0.0",
+  "description": "Ask how much protein you've had today or this week, your streak, averages and best protein sources. Your own ProteinOnly data, read-only; connect with a one-time code from the ProteinOnly app. By Adelyons.",
+  "mcpServers": {
+    "proteinonly": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/proteinonly/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
